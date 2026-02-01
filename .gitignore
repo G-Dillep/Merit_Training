@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+*.log
+*.sqlite3
+*.db
+.env
+.venv/
+venv/
+.env.*
+
+# Flask
+instance/
+.webassets-cache/
+
+# Node
+node_modules/
+
+# Build
+build/
+dist/
+
+# React
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Migrations cache
+backend/migrations/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Secrets
+*.pem
+*.key
